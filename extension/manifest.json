@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "ELSE UTM - Descărcare Completă Cursuri",
+  "short_name": "ELSE Downloader",
+  "version": "1.0.0",
+  "description": "Descarcă rapid toate cursurile, laboratoarele, folderele, cărțile și paginile de pe ELSE UTM (Moodle) ca arhivă .ZIP sau direct în foldere organizate.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "ELSE UTM Course Downloader",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://else.fcim.utm.md/*",
+    "https://else.utm.md/*",
+    "https://*.utm.md/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://else.fcim.utm.md/*",
+        "https://else.utm.md/*",
+        "https://*.utm.md/*"
+      ],
+      "js": [
+        "lib/utils.js",
+        "lib/zip.js",
+        "lib/crawler.js",
+        "panel.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

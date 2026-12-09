@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <title>ELSE UTM Course Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <header class="head">
+      <img src="../icons/icon48.png" alt="Logo" class="logo">
+      <div>
+        <h1>ELSE UTM Downloader</h1>
+        <p class="subtitle">Descărcare rapidă cursuri Moodle</p>
+      </div>
+    </header>
+
+    <div id="status-banner" class="banner">Se verifică pagina curentă...</div>
+
+    <div class="actions">
+      <button id="btn-open-panel" class="btn primary">📥 Deschide Panoul de Descărcare</button>
+      <button id="btn-go-else" class="btn secondary hidden">🌐 Mergi la else.fcim.utm.md</button>
+    </div>
+
+    <div class="divider"></div>
+
+    <label class="toggle-row">
+      <span>Arată butonul flotant pe ELSE</span>
+      <input type="checkbox" id="toggle-fab" checked>
+    </label>
+
+    <div class="meta-row">
+      <span>Istoric fișiere descărcate: <strong id="hist-count">0</strong></span>
+      <button id="btn-open-dl" class="link-btn">📂 Downloads</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

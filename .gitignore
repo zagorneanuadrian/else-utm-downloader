@@ -1,0 +1,5 @@
+# Built artifacts are published via GitHub Releases (run installer/build.ps1 locally)
+dist/
+*.log
+.DS_Store
+Thumbs.db
